@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="light">
+<html lang="en" dir="ltr" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ندا زيدان | Nada Zidan</title>
-<meta name="description" content="ندا زيدان — طالبة علوم حاسب ومطوّرة ويب (Front-End / Full-Stack). مشاريع وروابط وتواصل.">
+<title>Nada Zidan</title>
+<meta name="description" content="Nada Zidan — computer science student and web developer (front-end / full-stack). Projects, links and contact.">
 <style>
   :root{
     --bg:#f7f8fc; --panel:#ffffff; --ink:#0f172a; --muted:#5b6478; --line:#e4e8f0;
@@ -72,12 +72,16 @@
   .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
   .chips li{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
 
-  .contact{display:flex;flex-wrap:wrap;gap:10px}
+  .contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:440px}
+  .contact .btn{text-align:center}
   .foot{padding:28px 0 48px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
 
   @media (max-width:720px){
     .grid{grid-template-columns:1fr}
     .nav-links{display:none}
+  }
+  @media (max-width:520px){
+    .contact{grid-template-columns:1fr}
   }
   @media (max-width:420px){
     .hero{padding:40px 0 26px}
@@ -90,12 +94,12 @@
 
 <nav>
   <div class="nav-inner">
-    <span class="brand" data-ar="ندا زيدان" data-en="Nada Zidan">ندا زيدان</span>
+    <span class="brand" data-ar="ندا زيدان" data-en="Nada Zidan">Nada Zidan</span>
     <div class="nav-links">
-      <a href="#about" data-ar="عني" data-en="About">عني</a>
-      <a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a>
-      <a href="#skills" data-ar="المهارات" data-en="Skills">المهارات</a>
-      <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+      <a href="#about" data-ar="عني" data-en="About">About</a>
+      <a href="#projects" data-ar="المشاريع" data-en="Projects">Projects</a>
+      <a href="#skills" data-ar="المهارات" data-en="Skills">Skills</a>
+      <a href="#contact" data-ar="تواصل" data-en="Contact">Contact</a>
     </div>
     <div class="tools">
       <button id="langBtn" class="tbtn" type="button" aria-label="Switch language">EN</button>
@@ -107,15 +111,15 @@
 <div class="wrap">
 
   <header class="hero" id="top">
-    <p class="eyebrow" data-ar="مطوّرة ويب" data-en="Web developer">مطوّرة ويب</p>
-    <h1 data-ar="ندا زيدان" data-en="Nada Zidan">ندا زيدان</h1>
+    <p class="eyebrow" data-ar="مطوّرة ويب" data-en="Web developer">Web developer</p>
+    <h1 data-ar="ندا زيدان" data-en="Nada Zidan">Nada Zidan</h1>
     <p class="tagline"
        data-ar="طالبة علوم حاسب في سنة تالتة بجامعة الرياضة، بمدينة السادات. ببني واجهات ويب وتطبيقات كاملة، ومهتمة بأتمتة الذكاء الاصطناعي."
-       data-en="Third-year Computer Science student at Al-Riyada University, Sadat City. I build web interfaces and full-stack apps, and I am interested in AI automation.">طالبة علوم حاسب في سنة تالتة بجامعة الرياضة، بمدينة السادات. ببني واجهات ويب وتطبيقات كاملة، ومهتمة بأتمتة الذكاء الاصطناعي.</p>
+       data-en="Third-year Computer Science student at Al-Riyada University, Sadat City. I build web interfaces and full-stack apps, and I am interested in AI automation.">Third-year Computer Science student at Al-Riyada University, Sadat City. I build web interfaces and full-stack apps, and I am interested in AI automation.</p>
     <p class="hero-meta" data-ar="Front-End · Full-Stack · JavaScript, PHP, Python" data-en="Front-End · Full-Stack · JavaScript, PHP, Python">Front-End · Full-Stack · JavaScript, PHP, Python</p>
     <div class="cta">
-      <a class="btn primary" href="#projects" data-ar="شوف المشاريع" data-en="See my projects">شوف المشاريع</a>
-      <a class="btn" href="mailto:nadazidan1111@gmail.com" data-ar="كلّمني" data-en="Email me">كلّمني</a>
+      <a class="btn primary" href="#projects" data-ar="شوف المشاريع" data-en="See my projects">See my projects</a>
+      <a class="btn" href="mailto:nadazidan1111@gmail.com" data-ar="كلّمني" data-en="Email me">Email me</a>
     </div>
   </header>
 
@@ -123,44 +127,44 @@
     <h2 data-ar="عني" data-en="About">عني</h2>
     <p class="lead"
        data-ar="أنا ندا، طالبة علوم حاسب في سنة تالتة بجامعة الرياضة بمدينة السادات، متوقّع أتخرّج 2028. بحب أبني حاجات كاملة من الأول للآخر: الواجهة، والمنطق اللي وراها، والبيانات. المشاريع اللي تحت كلها شغل حقيقي كتبته بنفسي، والكود مفتوح على GitHub."
-       data-en="I am Nada, a third-year Computer Science student at Al-Riyada University in Sadat City, expecting to graduate in 2028. I like building complete things end to end: the interface, the logic behind it, and the data. The projects below are real work I wrote myself, and the code is open on GitHub.">أنا ندا، طالبة علوم حاسب في سنة تالتة بجامعة الرياضة بمدينة السادات، متوقّع أتخرّج 2028. بحب أبني حاجات كاملة من الأول للآخر: الواجهة، والمنطق اللي وراها، والبيانات. المشاريع اللي تحت كلها شغل حقيقي كتبته بنفسي، والكود مفتوح على GitHub.</p>
+       data-en="I am Nada, a third-year Computer Science student at Al-Riyada University in Sadat City, expecting to graduate in 2028. I like building complete things end to end: the interface, the logic behind it, and the data. The projects below are real work I wrote myself, and the code is open on GitHub.">I am Nada, a third-year Computer Science student at Al-Riyada University in Sadat City, expecting to graduate in 2028. I like building complete things end to end: the interface, the logic behind it, and the data. The projects below are real work I wrote myself, and the code is open on GitHub.</p>
   </section>
 
   <section id="projects">
     <h2 data-ar="المشاريع" data-en="Projects">المشاريع</h2>
-    <p class="lead" data-ar="مشروعين كاملين بواجهة عربية، كل واحد صفحة واحدة تشتغل من غير أي تثبيت." data-en="Two complete projects with Arabic interfaces. Each one is a single page that runs with no install.">مشروعين كاملين بواجهة عربية، كل واحد صفحة واحدة تشتغل من غير أي تثبيت.</p>
+    <p class="lead" data-ar="مشروعين كاملين بواجهة عربية، كل واحد صفحة واحدة تشتغل من غير أي تثبيت." data-en="Two complete projects with Arabic interfaces. Each one is a single page that runs with no install.">Two complete projects with Arabic interfaces. Each one is a single page that runs with no install.</p>
 
     <div class="grid">
       <article class="card">
         <h3 data-ar="متتبع المصاريف" data-en="Expense Tracker">متتبع المصاريف</h3>
         <p data-ar="تسجيل الدخل والمصاريف، ملخص للرصيد، رسم بياني للمصروفات حسب التصنيف بالنِسب، فلاتر بالشهر والتصنيف والبحث، وتصدير CSV بيفتح عربي في Excel. البيانات محفوظة في المتصفح."
-           data-en="Track income and expenses, see a balance summary, a per-category spend chart with percentages, filters by month, category and text search, and a CSV export that opens with Arabic intact in Excel. Data is saved in the browser.">تسجيل الدخل والمصاريف، ملخص للرصيد، رسم بياني للمصروفات حسب التصنيف بالنِسب، فلاتر بالشهر والتصنيف والبحث، وتصدير CSV بيفتح عربي في Excel. البيانات محفوظة في المتصفح.</p>
+           data-en="Track income and expenses, see a balance summary, a per-category spend chart with percentages, filters by month, category and text search, and a CSV export that opens with Arabic intact in Excel. Data is saved in the browser.">Track income and expenses, see a balance summary, a per-category spend chart with percentages, filters by month, category and text search, and a CSV export that opens with Arabic intact in Excel. Data is saved in the browser.</p>
         <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">localStorage</span></div>
-        <a class="more" href="https://github.com/nadazidan17/expense-tracker" target="_blank" rel="noopener" data-ar="الكود على GitHub ←" data-en="Code on GitHub →">الكود على GitHub ←</a>
+        <a class="more" href="https://github.com/nadazidan17/expense-tracker" target="_blank" rel="noopener" data-ar="الكود على GitHub ←" data-en="Code on GitHub →">Code on GitHub →</a>
       </article>
 
       <article class="card">
         <h3 data-ar="لوحة الطقس" data-en="Weather Dashboard">لوحة الطقس</h3>
         <p data-ar="بحث عن أي مدينة بالعربي أو الإنجليزي، الحالة الحالية بالحرارة والرطوبة والرياح والمطر، وتوقعات خمسة أيام من Open-Meteo بدون أي مفتاح API. لو الشبكة قطعت بتظهر رسالة واضحة وبيانات تجريبية."
-           data-en="Search any city in Arabic or English, current conditions with temperature, humidity, wind and rain, and a five-day forecast from Open-Meteo with no API key. If the network drops it shows a clear message and demo data.">بحث عن أي مدينة بالعربي أو الإنجليزي، الحالة الحالية بالحرارة والرطوبة والرياح والمطر، وتوقعات خمسة أيام من Open-Meteo بدون أي مفتاح API. لو الشبكة قطعت بتظهر رسالة واضحة وبيانات تجريبية.</p>
+           data-en="Search any city in Arabic or English, current conditions with temperature, humidity, wind and rain, and a five-day forecast from Open-Meteo with no API key. If the network drops it shows a clear message and demo data.">Search any city in Arabic or English, current conditions with temperature, humidity, wind and rain, and a five-day forecast from Open-Meteo with no API key. If the network drops it shows a clear message and demo data.</p>
         <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Open-Meteo API</span></div>
-        <a class="more" href="https://github.com/nadazidan17/weather-dashboard" target="_blank" rel="noopener" data-ar="الكود على GitHub ←" data-en="Code on GitHub →">الكود على GitHub ←</a>
+        <a class="more" href="https://github.com/nadazidan17/weather-dashboard" target="_blank" rel="noopener" data-ar="الكود على GitHub ←" data-en="Code on GitHub →">Code on GitHub →</a>
       </article>
     </div>
   </section>
 
   <section id="skills">
     <h2 data-ar="المهارات" data-en="Skills">المهارات</h2>
-    <p class="lead" data-ar="اللي بشتغل بيه فعلاً في المشاريع والكورس." data-en="What I actually use in projects and coursework.">اللي بشتغل بيه فعلاً في المشاريع والكورس.</p>
+    <p class="lead" data-ar="اللي بشتغل بيه فعلاً في المشاريع والكورس." data-en="What I actually use in projects and coursework.">What I actually use in projects and coursework.</p>
     <ul class="chips">
       <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>Python</li><li>MySQL</li>
-      <li data-ar="Git وGitHub" data-en="Git &amp; GitHub">Git وGitHub</li>
+      <li data-ar="Git وGitHub" data-en="Git &amp; GitHub">Git & GitHub</li>
     </ul>
   </section>
 
   <section id="contact">
     <h2 data-ar="تواصل" data-en="Contact">تواصل</h2>
-    <p class="lead" data-ar="مفتوحة لشغل بارت تايم عن بُعد أو تدريب." data-en="Open to remote part-time work and internships.">مفتوحة لشغل بارت تايم عن بُعد أو تدريب.</p>
+    <p class="lead" data-ar="مفتوحة لشغل بارت تايم عن بُعد أو تدريب." data-en="Open to remote part-time work and internships.">Open to remote part-time work and internships.</p>
     <div class="contact">
       <a class="btn primary" href="mailto:nadazidan1111@gmail.com">nadazidan1111@gmail.com</a>
       <a class="btn" href="https://github.com/nadazidan17" target="_blank" rel="noopener">GitHub</a>
@@ -168,8 +172,8 @@
   </section>
 
   <div class="foot">
-    <span data-ar="© 2026 ندا زيدان" data-en="© 2026 Nada Zidan">© 2026 ندا زيدان</span>
-    <span data-ar="صفحة واحدة، بدون أي مكتبات خارجية." data-en="One page, no external libraries.">صفحة واحدة، بدون أي مكتبات خارجية.</span>
+    <span data-ar="© 2026 ندا زيدان" data-en="© 2026 Nada Zidan">© 2026 Nada Zidan</span>
+    <span data-ar="صفحة واحدة، بدون أي مكتبات خارجية." data-en="One page, no external libraries.">One page, no external libraries.</span>
   </div>
 </div>
 
@@ -178,7 +182,7 @@
   'use strict';
   var KEY = 'nada.portfolio.v1';
 
-  var prefs = { lang: 'ar', theme: 'light' };
+  var prefs = { lang: 'en', theme: 'light' };
   try {
     var saved = window.localStorage.getItem(KEY);
     if (saved) {
