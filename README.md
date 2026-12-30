@@ -2,6 +2,8 @@
 
 A one-page personal portfolio for Nada Zidan, a third-year Computer Science student at Al-Riyada University in Sadat City, Egypt. Arabic by default, with an English toggle and a dark mode.
 
+**Live site:** https://nadazidan17.github.io/nada-portfolio/
+
 ![Screenshot of the portfolio](screenshot.png)
 
 ## What it does
